@@ -2,6 +2,8 @@
 
 A beautiful and modern personal portfolio website built with Next.js, featuring a clean design and internationalization support.
 
+![Portfolio Screenshot](./public/img/screenshot.png)
+
 ## 🚀 About Me
 I am a software engineer with almost 2 years of experience, specializing in backend development. I enjoy creating robust and efficient APIs, exploring new technologies, and solving complex structural problems.
 
