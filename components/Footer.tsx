@@ -1,18 +1,18 @@
+"use client";
 import React from "react";
+import { useLanguage } from "@/providers/LanguageProvider";
 
 function Footer() {
+  const { t } = useLanguage();
+
   return (
-    <div className=" w-full flex flex-col gap-y-2 font-light  dark:bg-gray-800 bg-white/80 backdrop-blur-2xl md:py-2 hover:shadow-white/20 md:px-8 p-4 rounded-2xl duration-500 ease-in-out">
-      <h2 className="font-bold dark:text-white/60 text-gray-700">Thanks for comming 😊</h2>
-      <p className="dark:text-white/80 text-gray-700 font text-sm">
-        © patriotkusuma {new Date().getFullYear()}- Made With 💖 : Inspired By{" "}
-        <a
-          href="https://dedepermana.vercel.app"
-          className="hover:text-blue-600"
-        >
-          Dede Permana
-        </a>
-      </p>
+    <div className="w-full flex items-center justify-between text-slate-400 bg-slate-900/30 border border-slate-800/60 py-4 px-6 rounded-2xl text-sm mt-4 backdrop-blur-md">
+      <div>
+        © {new Date().getFullYear()} Patriot Kusuma Sejati.
+      </div>
+      <div>
+        {t.footer.inspired} <a href="https://dedepermana.vercel.app" className="text-slate-300 hover:text-indigo-400 transition-colors font-medium">Dede Permana</a>
+      </div>
     </div>
   );
 }

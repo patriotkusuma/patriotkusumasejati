@@ -46,11 +46,11 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col md:flex-row gap-y-5  justify-between md:px-10 mx-auto   p-6 md:gap-x-5">
-      <div className="md:basis-1/4 basis-full dark:bg-gray-800 bg-white/80 backdrop-blur-2xl filter-blur-5 md:py-12 hover:shadow-white/20 dark:backdrop-blur-sm  flex items-start md:px-3 p-4 rounded-3xl hover:shadow-2xl duration-500 ease-in-out">
+    <main className="flex min-h-screen flex-col md:flex-row gap-8 justify-between md:px-12 mx-auto p-6 max-w-7xl relative z-10">
+      <div className="md:basis-1/3 xl:basis-1/4 basis-full bg-slate-900/50 backdrop-blur-xl border border-slate-800 rounded-2xl overflow-hidden shadow-xl transition-all duration-300 h-fit hover:border-slate-700">
         <Profile />
       </div>
-      <div className="md:basis-3/4 basis-full flex flex-col flex-wrap overflow-hidden relative gap-y-5">
+      <div className="md:basis-2/3 xl:basis-3/4 basis-full flex flex-col gap-8">
         <AboutMe />
         <Project />
         <Footer />

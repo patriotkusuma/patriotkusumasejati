@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import React from "react";
 
 type tabDescribableFunction = {
   tab: Array<string>;
@@ -8,28 +8,21 @@ type tabDescribableFunction = {
 };
 
 export const Tab = (fn: tabDescribableFunction) => {
-  // const [isActive, setIsActive] = useState("Project");
-
-  // const handleClick = (tab) => {
-  //   setIsActive(tab);
-  // };
   return (
-    <>
+    <div className="flex p-1 bg-slate-800/50 rounded-xl w-fit border border-slate-700/50">
       {fn.tab.map((mytab, index) => (
-        <li className="me-2" key={index}>
-          <a
-            href="#"
-            onClick={() => fn.handleClick(mytab)}
-            className={
-              fn.isActive === mytab
-                ? "inline-block p-4 text-white border-b-2 border-white rounded-t-lg active dark:text-blue-500 dark:border-blue-500"
-                : "inline-block p-4 text-blue-300 border-b-2 border-transparent rounded-t-lg hover:text-white duration-500 hover:border-gray-300 dark:hover:text-gray-300"
-            }
-          >
-            {mytab}
-          </a>
-        </li>
+        <button
+          key={index}
+          onClick={() => fn.handleClick(mytab)}
+          className={`px-5 py-2 text-sm font-medium rounded-lg transition-all duration-300 ${
+            fn.isActive === mytab
+              ? "bg-indigo-500 text-white shadow-md shadow-indigo-500/20"
+              : "text-slate-400 hover:text-slate-200 hover:bg-slate-700/50"
+          }`}
+        >
+          {mytab}
+        </button>
       ))}
-    </>
+    </div>
   );
 };
