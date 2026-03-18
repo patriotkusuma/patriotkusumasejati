@@ -1,11 +1,23 @@
 # Patriot Kusuma Sejati - Portfolio
 
-A beautiful and modern personal portfolio website built with Next.js, featuring a clean design and internationalization support.
+A professional, high-performance personal portfolio website showcasing my journey as a **Backend Developer**. Built using **Next.js 14**, **Tailwind CSS**, and featuring **Multi-language (i18n)** support with a modern **Glassmorphism** aesthetic.
 
 ![Portfolio Screenshot](./public/img/screenshot.png)
 
+## 📖 Table of Contents
+- [🚀 About Me](#-about-me)
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#️-tech-stack)
+- [📂 Project Structure](#-project-structure)
+- [🚦 Getting Started](#-getting-started)
+
 ## 🚀 About Me
-I am a software engineer with almost 2 years of experience, specializing in backend development. I enjoy creating robust and efficient APIs, exploring new technologies, and solving complex structural problems.
+I am a **Software Engineer** with nearly 2 years of experience, focused on building scalable and efficient backend systems. I specialize in designing robust APIs, optimizing database performance, and exploring cutting-edge technologies to solve complex problems.
+
+### 🎯 My Focus:
+- **Backend Engine**: Creating high-performance APIs and microservices.
+- **Clean Code**: Maintaining readable, maintainable, and well-documented codebases.
+- **Modern Web**: Building seamless full-stack experiences using modern frameworks.
 
 ## ✨ Features
 - **Modern UI/UX**: Built with a "glassmorphism" aesthetic, sleek dark mode, and responsive layouts.
