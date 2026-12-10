@@ -6,14 +6,20 @@ function Footer() {
   const { t } = useLanguage();
 
   return (
-    <div className="w-full flex items-center justify-between text-slate-400 bg-slate-900/30 border border-slate-800/60 py-4 px-6 rounded-2xl text-sm mt-4 backdrop-blur-md">
+    <footer className="w-full flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-zinc-500 border-t border-zinc-800/80 pt-6 text-xs font-mono">
+      <div>© {new Date().getFullYear()} Patriot Kusuma Sejati</div>
       <div>
-        © {new Date().getFullYear()} Patriot Kusuma Sejati.
+        {t.footer.inspired}{" "}
+        <a
+          href="https://dedepermana.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-zinc-400 hover:text-zinc-200 transition-colors underline underline-offset-4 decoration-zinc-700"
+        >
+          Dede Permana
+        </a>
       </div>
-      <div>
-        {t.footer.inspired} <a href="https://dedepermana.vercel.app" className="text-slate-300 hover:text-indigo-400 transition-colors font-medium">Dede Permana</a>
-      </div>
-    </div>
+    </footer>
   );
 }
 

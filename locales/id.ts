@@ -1,35 +1,52 @@
-export const id = {
-    profile: {
-        role: "Backend Developer",
-        location: "Bantul, DIY",
-        contactCmd: "Hubungi Saya",
-    },
-    about: {
-        cmd: "Tentang",
-        title: "Sedikit Tentang Saya 😊",
-        content: "Saya adalah seorang software engineer dengan pengalaman hampir 2 tahun. Terbiasa di pengembangan backend, menciptakan API yang kuat dan efisien, serta mengeksplorasi teknologi baru. Senang menyelesaikan masalah struktural yang kompleks dan memastikan kelancaran aliran data dalam aplikasi.",
-    },
-    projects: {
-        tabs: ["Proyek", "Pengalaman"],
-        view: "Kunjungi",
-        company: "Perusahaan",
-        desc: "Deskripsi",
-        tech: "Teknologi",
-        duration: "Durasi",
-    },
-    education: {
-        dir: "Pendidikan",
-        cmd: "Daftar",
-        degree: "Gelar",
-        duration: "Durasi",
-    },
-    footer: {
-        thanks: "Terima kasih sudah berkunjung 😊",
-        copyright: "©",
-        author: "Patriot Kusuma Sejati",
-        inspired: "Terinspirasi dari",
-    },
-    theme: {
-        langSwitch: "Bahasa",
-    }
+import type { Dictionary } from "./en";
+
+export const id: Dictionary = {
+  profile: {
+    role: "Software Engineer",
+    focus: "Backend & Systems",
+    location: "Bantul, Yogyakarta",
+    availability: "Terbuka untuk proyek",
+    contactCmd: "Chat via WhatsApp",
+  },
+  about: {
+    title: "Tentang",
+    content:
+      "Saya software engineer yang berbasis di Yogyakarta dengan pengalaman sekitar empat tahun membangun layanan backend, aplikasi web, dan tools desktop native. Belakangan ini banyak mengerjakan aplikasi desktop ringan dengan Rust dan Tauri, selain tetap mengembangkan sistem web produksi menggunakan Laravel, TypeScript, dan Next.js.",
+    stackTitle: "Teknologi Utama",
+    stacks: [
+      {
+        label: "Systems & Desktop",
+        items: ["Rust", "Tauri v2", "SQLite", "Linux (evdev/uinput)"],
+      },
+      {
+        label: "Backend & Data",
+        items: ["Laravel", "Node.js", "REST API", "MySQL"],
+      },
+      {
+        label: "Web & UI",
+        items: ["TypeScript", "Next.js", "React", "Tailwind CSS"],
+      },
+    ],
+  },
+  projects: {
+    tabs: ["Proyek", "Pengalaman"],
+    filters: [
+      { key: "all", label: "Semua" },
+      { key: "systems", label: "Desktop & Systems" },
+      { key: "web", label: "Web" },
+    ],
+    view: "Buka",
+    source: "GitHub",
+    updated: "Diperbarui",
+    company: "Konteks",
+    desc: "Deskripsi",
+    tech: "Teknologi",
+    duration: "Periode",
+  },
+  education: {
+    title: "Pendidikan",
+  },
+  footer: {
+    inspired: "Terinspirasi dari",
+  },
 };

@@ -1,16 +1,58 @@
 import type { Metadata } from "next";
-import { Inter, Fira_Code } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/header";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { LanguageProvider } from "@/providers/LanguageProvider";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const firaCode = Fira_Code({ subsets: ["latin"], variable: "--font-fira-code" });
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
+});
 
-export const metadata = {
-  // Keeping the default metadata export implicit or explicit, we shouldn't delete user's metadata that might be elsewhere. Wait, no metadata was here.
+export const metadata: Metadata = {
+  title: "Patriot Kusuma Sejati — Software Engineer",
+  description:
+    "Software Engineer focused on backend systems, APIs, and native desktop applications with Rust, Tauri, Laravel, and Next.js.",
+  authors: { name: "Patriot Kusuma Sejati" },
+  keywords: [
+    "Patriot Kusuma Sejati",
+    "Software Engineer",
+    "Backend Developer",
+    "Rust",
+    "Tauri",
+    "Laravel",
+    "Next.js",
+    "Yogyakarta",
+  ],
+  creator: "Patriot Kusuma Sejati",
+  publisher: "Patriot Kusuma Sejati",
+  icons: {
+    icon: "/img/iot.jpg",
+    shortcut: "/img/iot.jpg",
+    apple: "/img/iot.jpg",
+  },
+  openGraph: {
+    title: "Patriot Kusuma Sejati — Software Engineer",
+    description:
+      "Software Engineer focused on backend systems, APIs, and native desktop applications with Rust, Tauri, Laravel, and Next.js.",
+    url: "https://patriotkusuma.my.id",
+    type: "website",
+    images: {
+      url: "https://patriotkusuma.my.id/img/iot.jpg",
+      alt: "Patriot Kusuma Sejati",
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+  category: "Software Engineer",
 };
 
 export default function RootLayout({
@@ -19,13 +61,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark">
-      <body className={`${inter.className} ${inter.variable} ${firaCode.variable} bg-slate-950 text-slate-300 selection:bg-indigo-500/30 selection:text-white antialiased`}>
-        <LanguageProvider>
-          {children}
-        </LanguageProvider>
-        <Analytics/>
-        <SpeedInsights/>
+    <html lang="id" className="dark">
+      <body
+        className={`${inter.className} ${inter.variable} ${jetbrainsMono.variable} bg-[#0e0f12] text-zinc-300 selection:bg-zinc-700 selection:text-white antialiased`}
+      >
+        <LanguageProvider>{children}</LanguageProvider>
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
