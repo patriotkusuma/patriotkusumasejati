@@ -212,8 +212,8 @@ function Project({ repoStats = {} }: { repoStats?: RepoStatsMap }) {
                 onClick={() => setFilter(f.key as "all" | Category)}
                 className={`px-3 py-1 rounded-md text-xs font-mono transition-colors border ${
                   active
-                    ? "bg-zinc-800 text-zinc-100 border-zinc-700"
-                    : "bg-transparent text-zinc-500 border-zinc-800/80 hover:text-zinc-300"
+                    ? "bg-stone-900 text-[#fffdf8] border-stone-900 dark:bg-zinc-800 dark:text-zinc-100 dark:border-zinc-700"
+                    : "bg-[#fffdf8] text-stone-600 border-stone-300 hover:text-stone-900 hover:border-stone-400 dark:bg-transparent dark:text-zinc-500 dark:border-zinc-800/80 dark:hover:text-zinc-300"
                 }`}
               >
                 {f.label}
@@ -235,15 +235,15 @@ function Project({ repoStats = {} }: { repoStats?: RepoStatsMap }) {
           return (
             <article
               key={`${project.name}-${index}`}
-              className="group p-5 bg-[#141519] border border-zinc-800/80 rounded-xl hover:border-zinc-700 transition-colors flex flex-col justify-between gap-4"
+              className="group p-5 bg-[#fffdf8] dark:bg-[#141519] border border-stone-300 dark:border-zinc-800/80 shadow-[3px_3px_0px_#e4dfd3] hover:shadow-[4px_4px_0px_#c84b31] hover:border-[#c84b31]/60 dark:shadow-none dark:hover:shadow-none dark:hover:border-zinc-700 rounded-xl transition-all flex flex-col justify-between gap-4"
             >
               <div className="flex flex-col gap-2">
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <h3 className="text-zinc-100 font-medium text-[15px] leading-snug">
+                    <h3 className="text-stone-950 dark:text-zinc-100 font-semibold dark:font-medium text-[15px] leading-snug group-hover:text-[#c84b31] dark:group-hover:text-zinc-100 transition-colors">
                       {project.name}
                     </h3>
-                    <p className="text-xs font-mono text-zinc-500 mt-0.5">
+                    <p className="text-xs font-mono text-stone-500 dark:text-zinc-500 mt-0.5">
                       {project.company}
                       {stat?.pushedAt ? ` · ${t.projects.updated} ${stat.pushedAt}` : ""}
                     </p>
@@ -254,7 +254,7 @@ function Project({ repoStats = {} }: { repoStats?: RepoStatsMap }) {
                         href={project.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xs font-mono text-zinc-300 hover:text-white px-2.5 py-1 rounded-md bg-[#0e0f12] border border-zinc-800 hover:border-zinc-600 transition-colors"
+                        className="text-xs font-mono text-stone-800 hover:text-white hover:bg-[#c84b31] hover:border-[#c84b31] px-2.5 py-1 rounded-md bg-[#f4f0e6] border border-stone-300 dark:text-zinc-300 dark:hover:text-white dark:bg-[#0e0f12] dark:border-zinc-800 dark:hover:border-zinc-600 dark:hover:bg-[#0e0f12] transition-colors"
                       >
                         {t.projects.view} ↗
                       </a>
@@ -263,20 +263,20 @@ function Project({ repoStats = {} }: { repoStats?: RepoStatsMap }) {
                 </div>
 
                 {project.description && (
-                  <p className="text-sm text-zinc-400 leading-relaxed mt-1">
+                  <p className="text-sm text-stone-700 dark:text-zinc-400 leading-relaxed mt-1">
                     {project.description}
                   </p>
                 )}
               </div>
 
               {(project.duration || project.technologies) && (
-                <div className="pt-3 border-t border-zinc-800/70 flex flex-wrap items-center justify-between gap-2">
+                <div className="pt-3 border-t border-stone-200 dark:border-zinc-800/70 flex flex-wrap items-center justify-between gap-2">
                   {project.technologies && (
                     <div className="flex flex-wrap gap-1.5">
                       {project.technologies.map((tech, idx) => (
                         <span
                           key={idx}
-                          className="px-2 py-0.5 text-[11px] font-mono rounded bg-[#0e0f12] text-zinc-400 border border-zinc-800/90"
+                          className="px-2 py-0.5 text-[11px] font-mono rounded bg-[#f4f0e6] text-stone-700 border border-stone-300/80 dark:bg-[#0e0f12] dark:text-zinc-400 dark:border-zinc-800/90"
                         >
                           {tech}
                         </span>
@@ -284,7 +284,7 @@ function Project({ repoStats = {} }: { repoStats?: RepoStatsMap }) {
                     </div>
                   )}
                   {project.duration && (
-                    <span className="text-xs font-mono text-zinc-500">
+                    <span className="text-xs font-mono text-stone-500 dark:text-zinc-500">
                       {project.duration}
                     </span>
                   )}
@@ -293,7 +293,7 @@ function Project({ repoStats = {} }: { repoStats?: RepoStatsMap }) {
                       href={project.repoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs font-mono text-zinc-400 hover:text-zinc-100 transition-colors"
+                      className="text-xs font-mono text-stone-600 hover:text-[#c84b31] dark:text-zinc-400 dark:hover:text-zinc-100 transition-colors"
                     >
                       {t.projects.source} ↗
                     </a>

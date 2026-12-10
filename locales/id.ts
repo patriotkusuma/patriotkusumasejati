@@ -49,4 +49,8 @@ export const id: Dictionary = {
   footer: {
     inspired: "Terinspirasi dari",
   },
+  theme: {
+    toLight: "Ganti ke mode terang",
+    toDark: "Ganti ke mode gelap",
+  },
 };

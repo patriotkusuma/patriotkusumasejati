@@ -47,6 +47,10 @@ export const en = {
   footer: {
     inspired: "Inspired by",
   },
+  theme: {
+    toLight: "Switch to light mode",
+    toDark: "Switch to dark mode",
+  },
 };
 
 export type Dictionary = typeof en;

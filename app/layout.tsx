@@ -4,6 +4,7 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { LanguageProvider } from "@/providers/LanguageProvider";
+import { ThemeProvider } from "@/providers/ThemeProvider";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const jetbrainsMono = JetBrains_Mono({
@@ -61,11 +62,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className="dark">
+    <html lang="id" className="dark" suppressHydrationWarning>
       <body
-        className={`${inter.className} ${inter.variable} ${jetbrainsMono.variable} bg-[#0e0f12] text-zinc-300 selection:bg-zinc-700 selection:text-white antialiased`}
+        className={`${inter.className} ${inter.variable} ${jetbrainsMono.variable} selection:bg-[#c84b31]/20 selection:text-[#1c1917] dark:selection:bg-zinc-700 dark:selection:text-white antialiased`}
       >
-        <LanguageProvider>{children}</LanguageProvider>
+        <ThemeProvider>
+          <LanguageProvider>{children}</LanguageProvider>
+        </ThemeProvider>
         <Analytics />
         <SpeedInsights />
       </body>
